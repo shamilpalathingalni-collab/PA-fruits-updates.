@@ -1,1 +1,1 @@
-{"version":"1.21.3","file":"app-1.21.3.asar","sha256":"cafe5e852be19b52c9e6f235454d9a162825006c34ecfc62bfdb3c218a884cbf","notes":"Fixes Restore from a backup file"}
+{"version":"1.22.0","file":"app-1.22.0.asar","sha256":"237a482108bc298b160cc58de93e8cba5494cb62aa993c7bfbb1389d093f4ad6","notes":"Tells you when the other computer saved newer records to Google Drive"}
