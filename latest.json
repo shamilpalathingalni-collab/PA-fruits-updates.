@@ -1,1 +1,1 @@
-{"version":"1.21.2","file":"app-1.21.2.asar","sha256":"b41e7dce22cd3d9f8ed132283a49017f312bc14084e17d7d901e8b8275f70bb7","notes":"Google Drive backup also keeps the Excel workbooks"}
+{"version":"1.21.3","file":"app-1.21.3.asar","sha256":"cafe5e852be19b52c9e6f235454d9a162825006c34ecfc62bfdb3c218a884cbf","notes":"Fixes Restore from a backup file"}
