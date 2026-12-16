@@ -1,1 +1,1 @@
-{"version":"1.21.0","file":"app-1.21.0.asar","sha256":"8a1f03e28fff47f8e53f8d67217bdd68a0206b7f695dcae9725b27b2713e5877","notes":"Backup to Google Drive, backup reminder"}
+{"version":"1.21.1","file":"app-1.21.1.asar","sha256":"9dee6a9281176e7cb1e0b835288865ca89b9dbe69d040451996751cd89bc602b","notes":"Backup to Google Drive (keeps newest 30), backup reminder"}
