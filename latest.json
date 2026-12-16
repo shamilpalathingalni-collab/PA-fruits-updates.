@@ -1,1 +1,1 @@
-{"version":"1.22.0","file":"app-1.22.0.asar","sha256":"237a482108bc298b160cc58de93e8cba5494cb62aa993c7bfbb1389d093f4ad6","notes":"Tells you when the other computer saved newer records to Google Drive"}
+{"version":"1.22.1","file":"app-1.22.1.asar","sha256":"ecae14dbbd984fb53260210fcd39dc642bebf5c5739ff3bb555f44631c091a49","notes":"After unlocking, the date goes back to today"}
