@@ -1,1 +1,1 @@
-{"version":"1.21.1","file":"app-1.21.1.asar","sha256":"9dee6a9281176e7cb1e0b835288865ca89b9dbe69d040451996751cd89bc602b","notes":"Backup to Google Drive (keeps newest 30), backup reminder"}
+{"version":"1.21.2","file":"app-1.21.2.asar","sha256":"b41e7dce22cd3d9f8ed132283a49017f312bc14084e17d7d901e8b8275f70bb7","notes":"Google Drive backup also keeps the Excel workbooks"}
