@@ -1,1 +1,1 @@
-{"version":"1.22.1","file":"app-1.22.1.asar","sha256":"ecae14dbbd984fb53260210fcd39dc642bebf5c5739ff3bb555f44631c091a49","notes":"After unlocking, the date goes back to today"}
+{"version":"1.23.0","file":"app-1.23.0.asar","sha256":"c64b0d03fbd542b2e9c57dd1f534ecada386885d372bf5517631a520930613cf","notes":"Daily check when closing the app after new entries"}
