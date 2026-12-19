@@ -1,1 +1,1 @@
-{"version":"1.26.3","file":"app-1.26.3.asar","sha256":"d442afc47c45c1d3db3486ae703d4b85b0c33808fbd94b00a036da15e6d3228b","notes":"Undo and Redo now cover Bills pending, suppliers, products and setup"}
+{"version":"1.26.4","file":"app-1.26.4.asar","sha256":"398219fefa1ee116f0a84df5f63dbb8aa28c88e7df5e7c380ff276f66eb92230","notes":"Undo after Enter bill always brings the Bill pending line back"}
