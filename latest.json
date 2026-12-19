@@ -1,1 +1,1 @@
-{"version":"1.26.2","file":"app-1.26.2.asar","sha256":"c549f9d03836bdd292781902b1360b8d50be5528b0b1a78255b2c110e533d8aa","notes":"Bug fixes: reminder popup, History, Cash book layout, labels"}
+{"version":"1.26.3","file":"app-1.26.3.asar","sha256":"d442afc47c45c1d3db3486ae703d4b85b0c33808fbd94b00a036da15e6d3228b","notes":"Undo and Redo now cover Bills pending, suppliers, products and setup"}
