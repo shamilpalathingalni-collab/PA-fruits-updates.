@@ -1,1 +1,1 @@
-{"version":"1.27.0","file":"app-1.27.0.asar","sha256":"71fc856e155c9cf371a3f21fb809e31699a6c9124d477a4a7455ccad3c7296d0","notes":"New Cash history tab in Cash Hold, with image download"}
+{"version":"1.27.1","file":"app-1.27.1.asar","sha256":"6a0e39a8bdbb1df0e3be95e3017b250410721a356e0fea7bb22deb35e0113320","notes":"Looks for updates every 30 minutes by itself"}
