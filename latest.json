@@ -1,1 +1,1 @@
-{"version":"1.27.8","file":"app-1.27.8.asar","sha256":"bcfeb528c55ac68b7c6fa99d512fcee6e9d5797fe3d6926ce65a864b3a894807","notes":"Excel downloads now include Cash History, Everyone's Cash and Buying without paying sheets"}
+{"version":"1.27.9","file":"app-1.27.9.asar","sha256":"d8fc75bc8fa07b47f8a3bd639a44cdfbb56f783e56bd39c121aec22347be81f5","notes":"Excel: new sheets now work by formulas and entry sheets have room for 6+ years"}
