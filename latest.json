@@ -1,1 +1,1 @@
-{"version":"1.28.1","file":"app-1.28.1.asar","sha256":"162e3d245cfcd848a310e5f9edcab6812d683d2baf47c7b1d7a8a36c4d74c718","notes":"Cash history images follow the From and To dates"}
+{"version":"1.28.2","file":"app-1.28.2.asar","sha256":"750ad78407e98f21db7456ac8147b54ec30153357915649f3b791cb2c298e56a","notes":"Cash history images: long notes wrap so amounts always show"}
